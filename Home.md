@@ -1,6 +1,6 @@
 # What the hell is that!?
 
-Say Hi to the **Khaotica:** Universal generic bitestream analyzer inspired by FLAVOR. More information about FLAVOR is available at its[home page](http://flavor.sourceforge.net/)
+Say Hi to the **Khaotica:** Universal generic bitestream analyzer inspired by FLAVOR. More information about FLAVOR is available at its [home page](http://flavor.sourceforge.net/)
 
 
 # What can it do?
