@@ -14,3 +14,4 @@ There are a lot of place to improve:
 * SDK to extend functionality
 * Graphical User Interface
 * Dynamic bitstream viewer: parsing on the fly, editing\writing on the fly
+* Meta language to define primitive types to generalize parsing and go away from ISO specific.
